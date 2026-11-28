@@ -1,0 +1,37 @@
+WEBAPP HOA HOC 10 - CHUYEN DE 2 / BANG TUAN HOAN
+===================================================
+TEP MO DAU: index.html
+
+A. SU DUNG OFFLINE (KHONG CAN MANG)
+1. Mo index.html bang Chrome hoac Edge.
+2. Chon "Hoc sinh" hoac "Giao vien" o thanh tren.
+3. Co the mo dong thoi hai cua so/tabs:
+   - index.html#hoc-sinh : giao dien hoc sinh, tu luyen.
+   - index.html#giao-vien: giao dien giao vien, dap an va ho tro giang day.
+4. Khong can dang nhap, khong can Internet; KHONG the dong bo ket qua
+   giua cac thiet bi trong che do offline. Hoc sinh co the xuat CSV ket qua.
+
+B. DAY VA HOC DONG THOI QUA WI-FI NỘI BỘ (PYTHON 3.9+)
+1. Giai nen ZIP va giu index.html, server.py, du_lieu_cau_hoi.json chung thu muc.
+2. Tren may tinh giao vien Windows, bam KHOI_DONG_LOP_HOC.bat.
+   May Mac/Linux dung lenh: python3 server.py --port 8765
+3. Cua so hien dia chi va PIN giao vien (moi lan khoi dong PIN ngau nhien).
+   Giao vien mo http://localhost:8765/#giao-vien
+   Hoc sinh mo http://DIA_CHI_IP_MAY_GIAO_VIEN:8765/#hoc-sinh
+   Ca lop phai ket noi chung mot mang Wi-Fi; cho phep Python qua Firewall
+   Windows neu duoc hoi, chi cho phep mang private.
+4. Giao vien nhap PIN, chon chu de/muc do/so cau va bam Phat de cho lop.
+5. Hoc sinh vao "Luyen tap co cham", nhap ma nhom (tuy chon), bam Nhan de lop,
+   tra loi va bam Nop bai.
+6. Giao vien vao Bang dieu khien GV de xem ket qua tu dong cap nhat, xuat CSV.
+7. Ket qua LAN duoc luu trong du_lieu_lop_hoc.json tren may giao vien.
+
+C. GIOI HAN VA MINH BACH
+- Che do offline: khong dong bo du lieu giua cac may.
+- Che do LAN: dung HTTP; chi su dung tren mang noi bo tin cay, khong duoc
+  cong khai may chu ra Internet. PIN giao vien chi bao ve API xem ket qua;
+  dap an ton tai trong ma HTML de tu luyen, khong phu hop thi bao mat.
+- Ma nhom hoc sinh chi de phan biet luot nop, khong bat buoc nhap ho ten that.
+- Cac cau can doi chieu tu lieu goc khong duoc dung de cham tu dong.
+- Khi giao vien phat de moi, de cu khong nhan them bai; hoc sinh can nhan lai.
+- Noi dung mo phong la mo hinh truc quan, khong phai so lieu thi nghiem vat ly.

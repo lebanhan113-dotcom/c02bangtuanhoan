@@ -1,0 +1,25 @@
+WEBAPP CHUYEN DE 2 - BANG TUAN HOAN HOA HOC 10
+Ban su dung chung cho HOC SINH va GIAO VIEN
+
+Khoi chay: index.html
+- Mo index.html truc tiep: 2 vai tro, hoat dong OFFLINE, du lieu khong dong bo giua cac may.
+- Mo bang Python server.py tren Wi-Fi noi bo: phat de chung, nop bai dong thoi,
+  bang thong ke lop cho giao vien. Xem HUONG_DAN_INDEX_LOP_HOC.txt.
+
+Noi dung WebApp:
+- 118 nguyen to, co cong cu tra cuu va kham pha cau hinh electron.
+- Kien thuc 5 phan; xu huong tinh chat va mo phong.
+- 334 muc cau hoi/bai tap, trong do 165 cau du dieu kien cham tu dong.
+- De tu luyen theo chu de/muc do, tra phan hoi sau khi nop, xuat CSV.
+- Che do Giao vien xem dap an, loi giai va ket qua lop (khi dung server).
+- De kiem tra chinh thuc: can giao vien ra soat de/thu lai truoc khi su dung;
+  HTML client khong bao mat dap an, khong phu hop to chuc thi bao mat.
+
+Kiem tra ky thuat:
+- Kiem tra cu phap JS va Python: dat.
+- Kiem tra giao dien bang Chromium qua nap HTML: dat o kich thuoc 1440 va 390px.
+- Kiem tra API qua localhost: phat de, 7 luot nop (6 dong thoi), cham diem,
+  kiem tra PIN giao vien, tu choi de cu/du lieu khong hop le: dat.
+- Trinh duyet tu dong bi chinh sach moi truong chan truy cap URL file/HTTP,
+  nen chua kiem tra duoc tuong tac HTTP truc tiep tu trang trong trinh duyet;
+  giao tiep client va server duoc test tach biet.

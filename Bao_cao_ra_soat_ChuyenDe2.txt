@@ -1,0 +1,44 @@
+KIỂM ĐỊNH HỌC LIỆU CHUYÊN ĐỀ 2 – BẢNG TUẦN HOÀN
+Nguồn: 9 tập tài liệu và 1 sơ đồ tư duy do người dùng cung cấp.
+Tổng mục câu trích xuất: 334
+Đủ 4 lựa chọn và có dấu đáp án: 165
+Cần giáo viên duyệt trước khi chấm tự động (lỗi phát hiện): 28
+
+GHI NHẬN SAI LỆCH/ĐIỂM CẦN KIỂM TRA:
+1. Sơ đồ trong Phần 3, trang 2 ghi “trong nhóm A, tính phi kim tăng” khi Z tăng. Quy luật đúng: tính phi kim nhìn chung giảm khi đi xuống nhóm A.
+2. Ví dụ 2 phần 2.1.2 (trong PDF/Word) mô tả X,Y cùng nhóm A nhưng đưa Z=18 (Ar) và 26 (Fe) – không cùng nhóm A.
+3. Phần 2.1.1 câu 4 có cấu hình Ca gõ nhầm 3p³ thay cho 3p⁶ trong một đoạn lời giải.
+4. Phiếu kiểm tra số 2 câu 18: N có hợp chất oxide N₂O₅ và hydride NH₃; tài liệu gốc có phương án ký hiệu hydride thiếu chỉ số.
+5. Phần 2.4 câu 19 có hai phương án giống hệt nhau.
+6. Sơ đồ tư duy có các quy tắc ΔZ = 1/8/18/32 chỉ áp dụng dưới điều kiện xác định; WebApp không coi đó là định luật tổng quát cho mọi cặp nguyên tố.
+7. Bản chất “mô phỏng” trong WebApp là mô phỏng quy luật từ dữ liệu, không phải thí nghiệm đo lường thực tế.
+
+DANH SÁCH CÂU TỰ ĐỘNG LOẠI KHỎI PHẦN CHẤM:
+- 2.1.3. BÀI TEST SỐ 1 (SAU PHẦN 2) - ĐA.docx / Câu 3: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.1.3. BÀI TEST SỐ 1 (SAU PHẦN 2) - ĐA.docx / Câu 8: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.1.3. BÀI TEST SỐ 1 (SAU PHẦN 2) - ĐA.docx / Câu 20: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.1.3. BÀI TEST SỐ 1 (SAU PHẦN 2) - ĐA.docx / Câu 24: Phương án quá ngắn hoặc thiếu dữ kiện; Đề thiếu giá trị sau chữ bằng
+- 2.1.3. BÀI TEST SỐ 1 (SAU PHẦN 2) - ĐA.docx / Câu 25: Hai phương án trùng nội dung
+- 2.2.1. BẢNG TUẦN HOÀN - PHẦN 3.docx / Câu 26: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.1. BẢNG TUẦN HOÀN - PHẦN 3.docx / Câu 27: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.1. BẢNG TUẦN HOÀN - PHẦN 3.docx / Câu 47: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.2. BẢNG TUẦN HOÀN - PHẦN 4.docx / Câu 33: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.2. BẢNG TUẦN HOÀN - PHẦN 4.docx / Câu 36: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 1: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 3: Một phương án lựa chọn bị thiếu hoặc trùng kí hiệu trong tài liệu gốc.
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 12: Một số cấu hình electron trong phương án bị mất số mũ khi trích xuất từ Word.; Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 13: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 14: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 15: Hai phương án trùng nội dung
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 18: Phương án đúng bị mất chỉ số trong bản nguồn: N tạo N₂O₅ và NH₃; đáp án gốc ghi R₂O₅ và RH (thiếu ₃).
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 19: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.2.3. BÀI TEST SỐ 2 (SAU PHẦN 4).docx / Câu 25: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.3.1. BẢNG TUẦN HOÀN - PHẦN 5.docx / Câu 24: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.3.2. BÀI TEST SỐ 3 (SAU PHẦN 5).docx / Câu 4: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.3.2. BÀI TEST SỐ 3 (SAU PHẦN 5).docx / Câu 20: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.4. ÔN TẬP CHUYÊN ĐỀ 2.docx / Câu 14: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.4. ÔN TẬP CHUYÊN ĐỀ 2.docx / Câu 19: Hai lựa chọn A và D trùng nội dung; câu không có một đáp án duy nhất.; Hai phương án trùng nội dung
+- 2.4. ÔN TẬP CHUYÊN ĐỀ 2.docx / Câu 37: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.4. ÔN TẬP CHUYÊN ĐỀ 2.docx / Câu 38: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.4. ÔN TẬP CHUYÊN ĐỀ 2.docx / Câu 39: Phương án quá ngắn hoặc thiếu dữ kiện
+- 2.4. ÔN TẬP CHUYÊN ĐỀ 2.docx / Câu 40: Phương án quá ngắn hoặc thiếu dữ kiện
