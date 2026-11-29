@@ -1,0 +1,412 @@
+{
+  "kingdom": {
+    "title": "Vương quốc Nguyên tố",
+    "icon": "🏰",
+    "subtitle": "Hành trình vượt năm vùng đất",
+    "description": "Thu thập 15 ngôi sao kiến thức, giải mã từng vùng đất trong Vương quốc Bảng tuần hoàn.",
+    "stages": [
+      {
+        "id": "KING1",
+        "title": "Cấu tạo bảng tuần hoàn",
+        "intro": "Nguyên tắc sắp xếp • chu kì • nhóm",
+        "icon": "🏰",
+        "topic": 0,
+        "goal": "Xác định Z → viết cấu hình electron → tìm lớp n lớn nhất → đếm electron hóa trị → kết luận chu kì và nhóm.",
+        "tip": "Xác định Z → viết cấu hình electron → tìm lớp n lớn nhất → đếm electron hóa trị → kết luận chu kì và nhóm.",
+        "sample": "3 thử thách · 30 điểm"
+      },
+      {
+        "id": "KING2",
+        "title": "Xác định hai nguyên tố",
+        "intro": "Hai ô liền nhau • cùng nhóm • bài toán Z",
+        "icon": "🌉",
+        "topic": 1,
+        "goal": "Dùng hệ phương trình theo Z, sau đó đối chiếu vị trí, chu kì, nhóm; loại nghiệm không thỏa.",
+        "tip": "Dùng hệ phương trình theo Z, sau đó đối chiếu vị trí, chu kì, nhóm; loại nghiệm không thỏa.",
+        "sample": "3 thử thách · 30 điểm"
+      },
+      {
+        "id": "KING3",
+        "title": "Biến đổi tính chất tuần hoàn",
+        "intro": "Bán kính • độ âm điện • kim loại/phi kim",
+        "icon": "🌿",
+        "topic": 2,
+        "goal": "Vẽ mũi tên: bán kính tăng về góc trái-dưới; độ âm điện và tính phi kim tăng về góc phải-trên (xu hướng chung).",
+        "tip": "Vẽ mũi tên: bán kính tăng về góc trái-dưới; độ âm điện và tính phi kim tăng về góc phải-trên (xu hướng chung).",
+        "sample": "3 thử thách · 30 điểm"
+      },
+      {
+        "id": "KING4",
+        "title": "Oxide và hydroxide",
+        "intro": "Oxide cao nhất • hợp chất khí H • acid/base",
+        "icon": "💠",
+        "topic": 3,
+        "goal": "Trước khi viết oxide: xác định nhóm A, hóa trị cao nhất, cân bằng hóa trị với O (II) rồi rút gọn tỉ lệ.",
+        "tip": "Trước khi viết oxide: xác định nhóm A, hóa trị cao nhất, cân bằng hóa trị với O (II) rồi rút gọn tỉ lệ.",
+        "sample": "3 thử thách · 30 điểm"
+      },
+      {
+        "id": "KING5",
+        "title": "Định luật tuần hoàn và tổng ôn",
+        "intro": "Vị trí ↔ cấu tạo ↔ tính chất",
+        "icon": "👑",
+        "topic": 4,
+        "goal": "Quy trình 4 bước: xác định Z/vị trí → cấu hình → xét xu hướng → kiểm tra điều kiện và ngoại lệ.",
+        "tip": "Quy trình 4 bước: xác định Z/vị trí → cấu hình → xét xu hướng → kiểm tra điều kiện và ngoại lệ.",
+        "sample": "3 thử thách · 30 điểm"
+      }
+    ]
+  },
+  "detective": {
+    "title": "Thám tử Bảng tuần hoàn",
+    "icon": "🕵️",
+    "subtitle": "Tìm manh mối – phá án nguyên tố",
+    "description": "Năm hồ sơ bí ẩn, mỗi hồ sơ có ba nhiệm vụ tìm chứng cứ và một câu phá án.",
+    "stages": [
+      {
+        "id": "HS01",
+        "title": "Mật mã trong ô nguyên tố",
+        "intro": "Tìm ra nguyên tố từ Z, chu kì và electron hóa trị.",
+        "icon": "🗝️",
+        "topic": 0,
+        "level": 1,
+        "q": "Hồ sơ HS01: Nguyên tử X có Z = 12, thuộc chu kì 3, nhóm IIA. X là nguyên tố nào?",
+        "options": [
+          "Na",
+          "Al",
+          "Mg",
+          "Ca"
+        ],
+        "answer": 2,
+        "clues": [
+          "Số proton trong hạt nhân bằng 12.",
+          "Electron phân bố trên 3 lớp.",
+          "Có 2 electron ở lớp ngoài cùng."
+        ],
+        "why": "Z = 12 ứng với Mg: cấu hình [Ne]3s², chu kì 3, nhóm IIA (nhóm 2). Na có Z = 11; Al có Z = 13; Ca có Z = 20.",
+        "source": "Phần 1 – Cấu tạo bảng tuần hoàn (biên soạn từ kiến thức nguồn)"
+      },
+      {
+        "id": "HS02",
+        "title": "Cặp nguyên tố mất tích",
+        "intro": "Dùng quan hệ hai nguyên tố liên tiếp để giải mã.",
+        "icon": "🔎",
+        "topic": 1,
+        "level": 2,
+        "q": "Hồ sơ HS02: Hai nguyên tố X, Y liền nhau trong chu kì 3 và Zₓ + Zᵧ = 29. Cặp đó là?",
+        "options": [
+          "Mg và Al",
+          "Si và P",
+          "P và S",
+          "Na và Mg"
+        ],
+        "answer": 1,
+        "clues": [
+          "Hai nguyên tố có số hiệu nguyên tử liên tiếp.",
+          "Tổng hai số hiệu nguyên tử là 29.",
+          "Một nguyên tố thuộc nhóm IVA, nguyên tố kế tiếp thuộc nhóm VA."
+        ],
+        "why": "Đặt Zₓ = n, Zᵧ = n + 1: 2n + 1 = 29 ⇒ n = 14. Si (Z = 14), P (Z = 15) đều ở chu kì 3.",
+        "source": "Phần 2 – Xác định hai nguyên tố trong bảng tuần hoàn"
+      },
+      {
+        "id": "HS03",
+        "title": "Dấu vết bán kính bí ẩn",
+        "intro": "Truy nguyên quy luật bán kính và tính kim loại.",
+        "icon": "🧭",
+        "topic": 2,
+        "level": 1,
+        "q": "Hồ sơ HS03: X thuộc nhóm IA, chu kì 4, có bán kính lớn hơn Na. X là?",
+        "options": [
+          "Li",
+          "Mg",
+          "K",
+          "Cl"
+        ],
+        "answer": 2,
+        "clues": [
+          "Nguyên tố thuộc nhóm IA (nhóm 1).",
+          "Nguyên tố nằm ở chu kì 4.",
+          "Trong nhóm IA, bán kính tăng từ trên xuống dưới."
+        ],
+        "why": "K ở chu kì 4, nhóm IA, Z = 19. Xuống dưới trong một nhóm A, số lớp electron tăng nên bán kính nguyên tử thường tăng.",
+        "source": "Phần 3 – Sự biến đổi tính chất trong chu kì và nhóm A"
+      },
+      {
+        "id": "HS04",
+        "title": "Chiếc lọ oxide không nhãn",
+        "intro": "Xác định nguyên tố qua oxide và hợp chất với hydrogen.",
+        "icon": "⚗️",
+        "topic": 3,
+        "level": 2,
+        "q": "Hồ sơ HS04: Nguyên tố X thuộc nhóm VIA, chu kì 3, tạo oxide cao nhất XO₃ và hợp chất khí H₂X. X là?",
+        "options": [
+          "O",
+          "Cl",
+          "P",
+          "S"
+        ],
+        "answer": 3,
+        "clues": [
+          "X thuộc nhóm VIA (nhóm 16).",
+          "X ở chu kì 3.",
+          "Oxide cao nhất là SO₃; hợp chất khí với H là H₂S."
+        ],
+        "why": "Sulfur S thuộc chu kì 3, nhóm VIA; oxide cao nhất là SO₃, hợp chất khí với hydrogen là H₂S. Công thức SO₃ có số oxi hóa của S là +6.",
+        "source": "Phần 4 – Oxide cao nhất và hợp chất khí với hydrogen"
+      },
+      {
+        "id": "HS05",
+        "title": "Hồ sơ halogen cuối cùng",
+        "intro": "Suy luận đồng thời từ cấu hình electron và vị trí nguyên tố.",
+        "icon": "🏅",
+        "topic": 4,
+        "level": 3,
+        "q": "Hồ sơ HS05: X có Z = 35, cấu hình lớp ngoài cùng 4s²4p⁵, là phi kim nhóm VIIA. X là?",
+        "options": [
+          "Cl",
+          "Br",
+          "Kr",
+          "I"
+        ],
+        "answer": 1,
+        "clues": [
+          "Nguyên tử X có 35 proton.",
+          "Lớp ngoài cùng có 7 electron.",
+          "X ở chu kì 4, nhóm VIIA (nhóm 17)."
+        ],
+        "why": "Z = 35 là Br (bromine), cấu hình [Ar]3d¹⁰4s²4p⁵; chu kì 4, nhóm VIIA. Cl có Z = 17, Kr có Z = 36, I có Z = 53.",
+        "source": "Phần 5 – Định luật tuần hoàn và ý nghĩa bảng tuần hoàn"
+      }
+    ]
+  },
+  "race": {
+    "title": "Đường đua Tính tuần hoàn",
+    "icon": "🏎️",
+    "subtitle": "Đua xe kiến thức – cá nhân hoặc hai đội",
+    "description": "Tăng tốc bằng những đáp án chính xác; có đường đua và bảng điểm theo từng chặng.",
+    "stages": [
+      {
+        "id": "RACE01",
+        "title": "Vạch xuất phát: Giải mã ô nguyên tố",
+        "intro": "Khởi động bằng nguyên tắc sắp xếp, cấu hình electron, chu kì và nhóm.",
+        "icon": "🚦",
+        "goal": "Nhận biết cấu tạo bảng tuần hoàn và xác định chính xác vị trí nguyên tố.",
+        "tip": "Số ô = Z; số thứ tự chu kì = số lớp electron. Đếm electron hóa trị khi xác định nhóm A.",
+        "topic": 0
+      },
+      {
+        "id": "RACE02",
+        "title": "Khúc cua: Truy tìm cặp nguyên tố",
+        "intro": "Đưa xe qua khúc cua bằng cách xác định hai nguyên tố từ số hiệu nguyên tử và vị trí.",
+        "icon": "🧩",
+        "goal": "Tìm hai nguyên tố liên tiếp theo chu kì hoặc nhóm dựa trên điều kiện đề.",
+        "tip": "Hai nguyên tố liền kề trong cùng chu kì có chênh lệch Z bằng 1; hai nhóm A liên tiếp không phải lúc nào cũng có Z chênh 1.",
+        "topic": 1
+      },
+      {
+        "id": "RACE03",
+        "title": "Đường tăng tốc: Xu hướng tuần hoàn",
+        "intro": "Vượt cung đường quy luật bán kính nguyên tử, độ âm điện, tính kim loại và phi kim.",
+        "icon": "⚡",
+        "goal": "Phân tích đúng chiều biến đổi tính chất trong chu kì và nhóm A.",
+        "tip": "Trong một chu kì (trái sang phải): bán kính giảm, tính kim loại giảm; độ âm điện và tính phi kim nhìn chung tăng.",
+        "topic": 2
+      },
+      {
+        "id": "RACE04",
+        "title": "Trạm năng lượng: Oxide – Hydroxide",
+        "intro": "Nạp năng lượng bằng kiến thức oxide cao nhất, hợp chất với hydrogen và tính acid–base.",
+        "icon": "⚗️",
+        "goal": "Xác định hợp chất điển hình và so sánh tính acid–base theo vị trí.",
+        "tip": "Trong chu kì 3: tính base của oxide và hydroxide nhìn chung giảm, tính acid nhìn chung tăng từ trái sang phải.",
+        "topic": 3
+      },
+      {
+        "id": "RACE05",
+        "title": "Chung kết: Chinh phục định luật tuần hoàn",
+        "intro": "Dùng toàn bộ các manh mối khoa học để chạm đích và giành huy chương.",
+        "icon": "🏁",
+        "goal": "Vận dụng quan hệ cấu tạo – vị trí – tính chất để giải bài tổng hợp.",
+        "tip": "Đi từ cấu hình electron → vị trí → nhóm nguyên tố → xu hướng tính chất → công thức hợp chất.",
+        "topic": 4
+      }
+    ]
+  },
+  "lab": {
+    "title": "Phòng thí nghiệm Oxide",
+    "icon": "⚗️",
+    "subtitle": "Phân loại – suy luận – mở khóa ống nghiệm",
+    "description": "Năm bàn thí nghiệm, hoàn thành thử thách về oxide, hydroxide và tính acid–base.",
+    "stages": [
+      {
+        "id": "LAB01",
+        "title": "Bàn 1 · Nhận diện các oxide",
+        "intro": "Dùng kính hiển vi hóa học để phân loại những lọ oxide không nhãn.",
+        "icon": "🔬",
+        "goal": "Phân biệt oxide base, oxide acid và oxide lưỡng tính.",
+        "tip": "Na₂O và MgO là oxide base; Al₂O₃ lưỡng tính; SiO₂, P₂O₅ (quy ước), SO₃, Cl₂O₇ có tính acid.",
+        "topic": 3,
+        "sample": "Na₂O · MgO · Al₂O₃ · SiO₂",
+        "questionIds": [
+          "LAB001",
+          "LAB002",
+          "LAB003",
+          "LAB004"
+        ]
+      },
+      {
+        "id": "LAB02",
+        "title": "Bàn 2 · Điều chế oxide cao nhất",
+        "intro": "Hoàn thiện công thức hóa học cho các nguyên tố thuộc nhóm A.",
+        "icon": "⚗️",
+        "goal": "Từ nhóm A xác định hóa trị cao nhất và oxide tương ứng.",
+        "tip": "Đối với các nguyên tố nhóm A điển hình (trừ ngoại lệ như F): IA → R₂O; IIA → RO; IIIA → R₂O₃; IVA → RO₂; VA → R₂O₅; VIA → RO₃; VIIA → R₂O₇.",
+        "topic": 3,
+        "sample": "R₂O · RO · R₂O₃ · RO₂ · R₂O₅",
+        "questionIds": [
+          "LAB005",
+          "LAB006",
+          "LAB007",
+          "LAB008"
+        ]
+      },
+      {
+        "id": "LAB03",
+        "title": "Bàn 3 · Trạm thử hydroxide",
+        "intro": "Dùng chỉ thị tưởng tượng để nhận biết môi trường acid, base hoặc lưỡng tính.",
+        "icon": "🧴",
+        "goal": "Ghép hydroxide với nguyên tố và nhận biết tính acid–base.",
+        "tip": "NaOH là base mạnh; Mg(OH)₂ là base ít tan; Al(OH)₃ lưỡng tính; H₃PO₄, H₂SO₄ và HClO₄ là acid.",
+        "topic": 3,
+        "sample": "NaOH · Mg(OH)₂ · Al(OH)₃",
+        "questionIds": [
+          "LAB009",
+          "LAB010",
+          "LAB011",
+          "LAB012"
+        ]
+      },
+      {
+        "id": "LAB04",
+        "title": "Bàn 4 · Dải màu biến đổi tuần hoàn",
+        "intro": "So sánh chất theo vị trí của nguyên tố trên bảng tuần hoàn.",
+        "icon": "🌈",
+        "goal": "Nhận xét đúng chiều tăng/giảm tính acid và tính base.",
+        "tip": "Trong một chu kì, từ trái sang phải tính base của oxide/hydroxide nhìn chung giảm, tính acid tăng; trong cùng nhóm A, thường xuất hiện xu hướng ngược lại.",
+        "topic": 3,
+        "sample": "NaOH → Mg(OH)₂ → Al(OH)₃",
+        "questionIds": [
+          "LAB013",
+          "LAB014",
+          "LAB015",
+          "LAB016"
+        ]
+      },
+      {
+        "id": "LAB05",
+        "title": "Bàn 5 · Giải mã công thức bí mật",
+        "intro": "Vượt thử thách tính toán và tìm công thức hợp chất qua manh mối hóa học.",
+        "icon": "🧪",
+        "goal": "Suy ra hóa trị, công thức hợp chất khí với hydrogen và nguyên tử khối.",
+        "tip": "Với phi kim nhóm IVA–VIIA điển hình: hóa trị cao nhất với oxygen + hóa trị trong hydride khí = 8. Dùng phần trăm khối lượng để tìm Aᵣ.",
+        "topic": 3,
+        "sample": "RH₂ · RO₃ · R₂O₇ · 53,33%",
+        "questionIds": [
+          "LAB017",
+          "LAB018",
+          "LAB019",
+          "LAB020"
+        ]
+      }
+    ]
+  },
+  "arena": {
+    "title": "Đấu trường Hóa học 10",
+    "icon": "🏆",
+    "subtitle": "Chinh phục bốn cấp độ từ dễ tới khó",
+    "description": "Năm đấu trường, thi đấu cá nhân hoặc hai đội với câu hỏi tương đương mức độ.",
+    "stages": [
+      {
+        "id": "ARENA01",
+        "title": "CỔNG KIẾN THỨC",
+        "intro": "Giải mã cấu tạo bảng tuần hoàn, số hiệu nguyên tử, chu kì và nhóm.",
+        "goal": "Từ cấu hình electron suy ra vị trí nguyên tố; lưu ý nguyên tố d và ngoại lệ cấu hình.",
+        "tip": "Ô nguyên tố = Z; số chu kì = số lớp electron; nhóm A thường tương ứng số electron hóa trị. Với kim loại chuyển tiếp cần xem các electron ns và (n−1)d.",
+        "sample": "Z · chu kì · nhóm A/B",
+        "icon": "🏁",
+        "topic": 0,
+        "questionIds": [
+          "Q001",
+          "Q005",
+          "Q009",
+          "Q012"
+        ]
+      },
+      {
+        "id": "ARENA02",
+        "title": "TRUY TÌM NGUYÊN TỐ",
+        "intro": "Xác định nguyên tố bí ẩn từ vị trí và các dữ kiện về Z.",
+        "goal": "Giải hệ số hiệu nguyên tử của hai nguyên tố liên tiếp và xác định nhóm, chu kì.",
+        "tip": "Hai nguyên tố liên tiếp trong cùng một chu kì: Z₂=Z₁+1. Cùng nhóm A và hai chu kì liên tiếp: hiệu Z phụ thuộc vị trí và độ dài chu kì.",
+        "sample": "Zₓ + Zᵧ · hai nguyên tố liên tiếp",
+        "icon": "🧭",
+        "topic": 1,
+        "questionIds": [
+          "Q015",
+          "Q017",
+          "Q021",
+          "Q025"
+        ]
+      },
+      {
+        "id": "ARENA03",
+        "title": "BẢN ĐỒ QUY LUẬT",
+        "intro": "So sánh bán kính, độ âm điện, tính kim loại và phi kim.",
+        "goal": "Giải thích được các xu hướng tuần hoàn bằng cấu hình electron và điện tích hạt nhân.",
+        "tip": "Trong chu kì, Z tăng thường làm bán kính giảm, độ âm điện và tính phi kim tăng. Trong nhóm A, đi xuống thường cho xu hướng ngược lại.",
+        "sample": "Bán kính · độ âm điện · tính kim loại",
+        "icon": "⚡",
+        "topic": 2,
+        "questionIds": [
+          "Q028",
+          "Q032",
+          "Q036",
+          "Q040"
+        ]
+      },
+      {
+        "id": "ARENA04",
+        "title": "THỬ THÁCH HỢP CHẤT",
+        "intro": "Xác định oxide, hydroxide và quy luật biến đổi acid – base.",
+        "goal": "Xác định công thức oxide cao nhất và tính acid – base; ngoại lệ fluorine.",
+        "tip": "Chu kì 3: Na₂O, MgO là oxide base; Al₂O₃ lưỡng tính; SiO₂, P₂O₅, SO₃, Cl₂O₇ có tính acid. Quy tắc oxide hóa trị cao nhất không áp dụng máy móc cho fluorine.",
+        "sample": "Na₂O · MgO · Al₂O₃ · SO₃",
+        "icon": "🧪",
+        "topic": 3,
+        "questionIds": [
+          "Q042",
+          "Q046",
+          "Q050",
+          "Q054"
+        ]
+      },
+      {
+        "id": "ARENA05",
+        "title": "CHUNG KẾT ĐỊNH LUẬT",
+        "intro": "Vận dụng định luật tuần hoàn và tổng hợp kiến thức để chinh phục cúp vàng.",
+        "goal": "Liên hệ cấu tạo nguyên tử – vị trí – tính chất; tính toán hợp chất khi đủ dữ kiện.",
+        "tip": "Dựa trên số proton, electron trong ion, cấu hình electron và nhóm để xác định nguyên tố trước khi suy ra hợp chất. Kiểm tra chỉ số và cân bằng hóa trị.",
+        "sample": "[Ne] · [Ar] · oxide cao nhất",
+        "icon": "🏆",
+        "topic": 4,
+        "questionIds": [
+          "Q057",
+          "Q060",
+          "Q063",
+          "Q067"
+        ]
+      }
+    ]
+  }
+}
